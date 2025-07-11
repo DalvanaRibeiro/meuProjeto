@@ -10,7 +10,8 @@ app.use(express.json());
 let produtos = [
   { id: 1, nome: "Notebook Gamer", preco: 5500, estoque: 5 },
   { id: 2, nome: "Mouse RGB", preco: 150, estoque: 20 },
-  { id: 3, nome: "Teclado Mecânico", preco: 350, estoque: 15 }
+  { id: 3, nome: "Teclado Mecânico", preco: 350, estoque: 15 },
+  { id: 4, nome: "Editei aqui", preco: 350, estoque: 15 }
 ];
 
 // Rota inicial
